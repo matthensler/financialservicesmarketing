@@ -1,0 +1,1 @@
+window.CALC={o:{a:['usd',function({spend,cl,fee}){return spend/cl}],b:['num',function({spend,cl,fee}){return spend/cl/fee*12}],c:['usd',function({spend,cl,fee}){return cl*fee}]},share:"{a} per client, {b} months to earn back"};
